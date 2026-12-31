@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T16:17:39.840Z",
+  "generatedAt": "2026-12-31T16:31:20.374Z",
   "window": {
-    "from": "2026-10-08T00:00:00.000Z",
-    "through": "2026-12-30T16:17:39.840Z",
+    "from": "2026-10-09T00:00:00.000Z",
+    "through": "2026-12-31T16:31:20.374Z",
     "calendarDays": 84
   },
   "methodology": "Unique commits authored by Aatif-Junaid on default branches of owned, public, non-fork repositories. Grouped by UTC committer date. Excludes private repositories, other branches, forks, and bot-authored commits. Active days are UTC dates with at least one included commit. Not GitHub contribution totals.",
@@ -20,77 +20,59 @@
       "url": "https://github.com/Aatif-Junaid/gtm-lifecycle-engine"
     }
   ],
-  "authoredCommits": 69,
-  "activeDays": 14,
+  "authoredCommits": 66,
+  "activeDays": 13,
   "weeks": [
     {
-      "start": "2026-10-08",
-      "commits": 11
-    },
-    {
-      "start": "2026-10-15",
-      "commits": 2
-    },
-    {
-      "start": "2026-10-22",
-      "commits": 6
-    },
-    {
-      "start": "2026-10-29",
-      "commits": 3
-    },
-    {
-      "start": "2026-11-05",
-      "commits": 0
-    },
-    {
-      "start": "2026-11-12",
-      "commits": 1
-    },
-    {
-      "start": "2026-11-19",
-      "commits": 7
-    },
-    {
-      "start": "2026-11-26",
+      "start": "2026-10-09",
       "commits": 8
     },
     {
-      "start": "2026-12-03",
+      "start": "2026-10-16",
+      "commits": 2
+    },
+    {
+      "start": "2026-10-23",
+      "commits": 6
+    },
+    {
+      "start": "2026-10-30",
+      "commits": 3
+    },
+    {
+      "start": "2026-11-06",
       "commits": 0
     },
     {
-      "start": "2026-12-10",
+      "start": "2026-11-13",
+      "commits": 1
+    },
+    {
+      "start": "2026-11-20",
+      "commits": 7
+    },
+    {
+      "start": "2026-11-27",
+      "commits": 8
+    },
+    {
+      "start": "2026-12-04",
+      "commits": 0
+    },
+    {
+      "start": "2026-12-11",
       "commits": 10
     },
     {
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "commits": 0
     },
     {
-      "start": "2026-12-24",
+      "start": "2026-12-25",
       "commits": 21
     }
   ],
   "commits": [
-    {
-      "sha": "a42f9cb6fbe783164ccc08cb81e0646c9f4bb72b",
-      "date": "2026-10-08T03:31:54Z",
-      "repository": "Aatif_Junaid-Website",
-      "url": "https://github.com/Aatif-Junaid/Aatif_Junaid-Website/commit/a42f9cb6fbe783164ccc08cb81e0646c9f4bb72b"
-    },
-    {
-      "sha": "f98437dc7255c909389b9e761ea019ca436ad736",
-      "date": "2026-10-08T21:55:29Z",
-      "repository": "Aatif-Junaid",
-      "url": "https://github.com/Aatif-Junaid/Aatif-Junaid/commit/f98437dc7255c909389b9e761ea019ca436ad736"
-    },
-    {
-      "sha": "c5b2c3a5658e32ba2c005315b86e4744b02e15f4",
-      "date": "2026-10-08T22:21:23Z",
-      "repository": "Aatif-Junaid",
-      "url": "https://github.com/Aatif-Junaid/Aatif-Junaid/commit/c5b2c3a5658e32ba2c005315b86e4744b02e15f4"
-    },
     {
       "sha": "4fb94c08e741db1780ebfaa78cba361515084267",
       "date": "2026-10-09T02:35:06Z",
